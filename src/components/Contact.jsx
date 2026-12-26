@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, BookOpen } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 
 // ============================================================
@@ -164,6 +164,10 @@ const Contact = () => {
                   <a href="https://github.com/t3xture-op" target="_blank" rel="noopener noreferrer" className="social-icon-btn github" title="GitHub">
                     <Github size={20} />
                     <span>GitHub</span>
+                  </a>
+                  <a href="https://medium.com/@sivadathvaliyavila" target="_blank" rel="noopener noreferrer" className="social-icon-btn medium" title="Medium">
+                    <BookOpen size={20} />
+                    <span>Medium</span>
                   </a>
                 </div>
               </div>

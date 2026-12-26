@@ -103,6 +103,90 @@ const Projects = () => {
         'Applied responsive CSS best practices to guarantee seamless layout matching across phone, tablet, and desktop viewports.',
         'Optimized core asset bundles and script execution to reduce average initial page load latency.'
       ]
+    },
+    {
+      id: 5,
+      title: 'GoJWTHack — JWT Security Toolkit',
+      category: 'Cybersecurity — Offensive Security',
+      year: '2026',
+      summary: 'An offline JWT security testing toolkit built in Go for red teamers and penetration testers to decode, crack, brute-force, and forge JSON Web Tokens.',
+      stats: '4 Attack Modes | Go CLI',
+      tech: ['Go', 'JWT', 'HMAC/RSA', 'CLI', 'Security Testing', 'Wordlists'],
+      github: 'https://github.com/t3xture-op/jwt-cracker',
+      demo: '#',
+      gradient: 'var(--accent-gradient-3)',
+      bullets: [
+        'Implemented header and payload decoding without signature verification for rapid token inspection.',
+        'Built dictionary cracking and smart mutation-based brute-force engines targeting HMAC-signed JWTs (HS256, HS384, HS512).',
+        'Added automated forge attack modes including alg=none bypass, RS256-to-HS256 algorithm confusion, claim forging, and kid header injection.'
+      ]
+    },
+    {
+      id: 6,
+      title: 'AI Agent Security Hardening',
+      category: 'AI Security — Prompt Injection Defense',
+      year: '2026',
+      summary: 'Security-hardened an AI sales assistant against prompt injection, unauthorized data exfiltration, and tool-abuse attacks while preserving all legitimate customer workflows.',
+      stats: '5/5 Attacks Blocked | Python',
+      tech: ['Python', 'AI Security', 'Guardrails', 'Pytest', 'Access Control', 'Sanitization'],
+      github: 'https://github.com/t3xture-op/ai-agent-security-fix',
+      demo: '#',
+      gradient: 'var(--accent-gradient-4)',
+      bullets: [
+        'Enforced strict customer identity verification before allowing CRM account lookups or discount actions.',
+        'Isolated untrusted Contact-sales form inputs using a tool-less reader so injected instructions cannot reach tool-calling models.',
+        'Added human-in-the-loop approval gates for discounts above 10% and outbound emails, plus URL/link sanitization on replies.'
+      ]
+    },
+    {
+      id: 7,
+      title: 'Job Automation Backend',
+      category: 'AI & Workflow Automation',
+      year: '2026',
+      summary: 'A modular Python backend for n8n-driven job-search automation that scrapes listings, scores fit with a local Ollama LLM, tailors DOCX resumes, and drafts outreach emails.',
+      stats: 'FastAPI + Ollama | n8n',
+      tech: ['Python', 'FastAPI', 'Ollama LLM', 'n8n', 'Discord.py', 'BeautifulSoup', 'python-docx', 'Google Sheets'],
+      github: 'https://github.com/t3xture-op/Job-Automation-',
+      demo: '#',
+      gradient: 'var(--accent-gradient-2)',
+      bullets: [
+        'Built scrapers and discovery pipelines for LinkedIn, Indeed, Naukri, Internshala, and company career pages.',
+        'Integrated local Ollama LLM evaluation to classify roles into AUTO_APPLY, REVIEW, or REJECT tiers.',
+        'Automated tailored DOCX resume generation, personalized cold-email drafting, Discord notifications, and Google Sheets tracking via FastAPI.'
+      ]
+    },
+    {
+      id: 8,
+      title: 'E-Commerce REST API',
+      category: 'Backend Engineering — Node.js',
+      year: '2026',
+      summary: 'A production-structured Node.js and Express REST API featuring JWT access/refresh auth, unlimited-depth materialized-path categories, transactional orders, Swagger docs, and Docker support.',
+      stats: 'JWT Auth | Swagger + Docker',
+      tech: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Joi', 'Swagger', 'Jest', 'Docker'],
+      github: 'https://github.com/t3xture-op/Node-ecommerce-REST-API-s',
+      demo: '#',
+      gradient: 'var(--accent-gradient-1)',
+      bullets: [
+        'Implemented role-based access control (Admin/Customer) with bcrypt password hashing, JWT refresh tokens, and rate limiting.',
+        'Engineered unlimited-depth nested category trees using a materialized-path model with circular-reference protection.',
+        'Built multi-product order processing with backend-calculated totals, transactional stock deduction, Joi validation, Swagger/OpenAPI docs, and Jest/Supertest suites.'
+      ]
+    },
+    {
+      id: 9,
+      title: 'Solana Transfers Substreams',
+      category: 'Blockchain Data Indexing — Rust',
+      year: '2026',
+      summary: 'A Rust and WebAssembly Substreams module that streams and indexes transfer events from Solana mainnet-beta blocks into structured Protobuf outputs.',
+      stats: 'Mainnet-Beta | Rust/WASM',
+      tech: ['Rust', 'Substreams', 'Solana', 'Protobuf', 'WebAssembly', 'bs58'],
+      github: 'https://github.com/t3xture-op/solana-transfers',
+      demo: '#',
+      gradient: 'var(--accent-gradient-2)',
+      bullets: [
+        'Developed a custom `map_transfers` Substreams module compiled to `wasm32-unknown-unknown` for high-throughput Solana block processing.',
+        'Defined Protobuf schemas (`transfers.proto`) and integrated `substreams-solana` to extract non-vote block transfer activity.'
+      ]
     }
   ];
 

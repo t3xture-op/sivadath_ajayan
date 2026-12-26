@@ -11,6 +11,7 @@ const Navbar = ({ activeSection, isLightTheme, toggleTheme, setShowTerminal }) =
     { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Blogs', href: '#blogs' },
     { name: 'Contact', href: '#contact' },
   ];
 

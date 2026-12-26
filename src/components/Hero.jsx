@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, FileText, ArrowRight } from 'lucide-react';
+import { Mail, Phone, MapPin, FileText, ArrowRight, BookOpen } from 'lucide-react';
 
 const Github = ({ size = 20, className }) => (
   <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -91,6 +91,9 @@ const Hero = ({ handleScrollTo }) => {
             </a>
             <a href="https://linkedin.com/in/sivadath-ajayan" target="_blank" rel="noopener noreferrer" className="social-link" title="LinkedIn">
               <Linkedin size={20} />
+            </a>
+            <a href="https://medium.com/@sivadathvaliyavila" target="_blank" rel="noopener noreferrer" className="social-link" title="Medium Blog">
+              <BookOpen size={20} />
             </a>
           </div>
         </div>
